@@ -1,0 +1,155 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page background */
+body {
+  background: #050505;
+  font-family: Inter, Arial, sans-serif;
+}
+
+/* Center the app */
+#root {
+  display: flex;
+  justify-content: center;
+}
+
+/* Main app container */
+.app-container {
+  width: 420px;
+  min-height: 100vh;
+  background: #000;
+  color: white;
+  position: relative;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.navbar-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  gap: 16px;
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.nav-links span:hover {
+  color: #00e0b8;
+  cursor: pointer;
+}
+
+/* Hero section */
+.hero {
+  padding: 24px 16px;
+}
+
+.hero-title {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero-highlight {
+  color: #00e0b8;
+}
+
+/* Input field */
+.search-box {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #1f1f1f;
+  background: #0a0a0a;
+  color: white;
+  font-size: 14px;
+}
+
+/* Quick add pills */
+.quick-add {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.pill {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 1px solid #1f1f1f;
+  background: #0a0a0a;
+  font-size: 12px;
+  color: #cfcfcf;
+  cursor: pointer;
+}
+
+.pill:hover {
+  border-color: #00e0b8;
+  color: white;
+}
+
+/* Button */
+.primary-button {
+  margin-top: 24px;
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: #121212;
+  color: #777;
+  font-size: 14px;
+}
+
+/* Bottom Navigation */
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 420px;
+  background: #000;
+  border-top: 1px solid #1f1f1f;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 0;
+  z-index: 100;
+}
+
+.bottom-nav-item {
+  text-align: center;
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.bottom-nav-item:hover {
+  color: #00e0b8;
+  cursor: pointer;
+}
+
+/* Responsive mobile */
+@media (max-width: 500px) {
+  .app-container {
+    width: 100%;
+  }
+
+  .bottom-nav {
+    width: 100%;
+    left: 0;
+    transform: none;
+  }
+}
